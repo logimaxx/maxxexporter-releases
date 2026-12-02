@@ -1,2 +1,3 @@
-# maxxbom-releases
-MaxxBOM downloads
+# maxxexporter-releases
+MaxxExporter downloads
+
